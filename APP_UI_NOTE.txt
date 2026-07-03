@@ -1,0 +1,7 @@
+BLACKWOLF V3.5.4 — MOBILE APP UI ONLY
+
+- index.html = เว็บไซต์เดิม ไม่เปลี่ยน UI
+- mobile-app.html = UI สำหรับแอปที่ติดตั้งบนมือถือ
+- manifest.webmanifest เปิด mobile-app.html เมื่อกดไอคอนแอป
+- การเข้าเว็บไซต์ตามปกติยังเปิด index.html และใช้หน้าตาเดิม
+- รองรับ Safe Area และหน้าจอมือถือขนาดเล็กถึงขนาดใหญ่
